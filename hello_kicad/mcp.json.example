@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "KiCadMCP": {
+      "command": "<PATH_TO_KICAD_MCP_PRO_EXE>",
+      "args": [],
+      "env": {
+        "KICAD_CLI_PATH": "<PATH_TO_KICAD_CLI_EXE>",
+        "KICAD_MCP_KICAD_CLI": "<PATH_TO_KICAD_CLI_EXE>",
+        "KICAD_MCP_OPERATING_MODE": "write",
+        "KICAD_MCP_PROFILE": "full",
+        "KICAD_MCP_WORKSPACE_ROOT": "<PATH_TO_REPO>/hello_kicad",
+        "KICAD_MCP_PROJECT_DIR": "<PATH_TO_REPO>/hello_kicad"
+      }
+    }
+  }
+}

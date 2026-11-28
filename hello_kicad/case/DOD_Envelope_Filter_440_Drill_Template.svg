@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <style>
+    .title { font-family: Arial, sans-serif; font-size: 5px; font-weight: bold; fill: #111; }
+    .subtitle { font-family: Arial, sans-serif; font-size: 3.2px; fill: #333; }
+    .label { font-family: Arial, sans-serif; font-size: 2.8px; font-weight: bold; fill: #000; text-anchor: middle; }
+    .dim { font-family: Arial, sans-serif; font-size: 2.4px; fill: #444; text-anchor: middle; }
+    .outline { fill: #eef8ef; stroke: #111; stroke-width: 0.4; }
+    .cavity { fill: none; stroke: #2b7a3d; stroke-width: 0.25; stroke-dasharray: 1.5,1.0; }
+    .pcb { fill: rgba(20,140,70,0.12); stroke: #0d6efd; stroke-width: 0.3; stroke-dasharray: 2.0,1.0; }
+    .hole { fill: #fff; stroke: #d00000; stroke-width: 0.35; }
+    .cross { stroke: #d00000; stroke-width: 0.2; }
+    .centerline { stroke: #888; stroke-width: 0.15; stroke-dasharray: 2,1; }
+  </style>
+
+  <!-- Header -->
+  <text x="15" y="14" class="title">DOD Envelope Filter 440 (+ Voice / Bass MOD) — 1:1 穴あけ加工テンプレート (Actual Size)</text>
+  <text x="15" y="19" class="subtitle">外寸: 117.0 mm (L) × 73.0 mm (W) × 38.0 mm (Body) + 4.0 mm (Lid) | ※印刷時は倍率「100%（実際のサイズ）」に設定してください</text>
+
+  <!-- 50mm Calibration Scale -->
+  <g transform="translate(15, 24)">
+    <line x1="0" y1="0" x2="50" y2="0" stroke="#000" stroke-width="0.4"/>
+    <line x1="0" y1="-2" x2="0" y2="2" stroke="#000" stroke-width="0.4"/>
+    <line x1="10" y1="-1" x2="10" y2="1" stroke="#000" stroke-width="0.25"/>
+    <line x1="20" y1="-1" x2="20" y2="1" stroke="#000" stroke-width="0.25"/>
+    <line x1="30" y1="-1" x2="30" y2="1" stroke="#000" stroke-width="0.25"/>
+    <line x1="40" y1="-1" x2="40" y2="1" stroke="#000" stroke-width="0.25"/>
+    <line x1="50" y1="-2" x2="50" y2="2" stroke="#000" stroke-width="0.4"/>
+    <text x="25" y="-1.5" class="dim">検尺スケール: 50.0 mm (定規で50mmであることを確認)</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP PANEL VIEW (Center at X=105, Y=145)                            -->
+  <!--    Note: SVG +Y is Down (South), so Pedal North (+Y_cad) is SVG -Y    -->
+  <!-- ===================================================================== -->
+  <g transform="translate(105, 145)">
+    <text x="0" y="-63" class="label" style="font-size:3.5px;">【天面 (Top Panel) — 73.0 mm × 117.0 mm】</text>
+
+    <!-- Outer Enclosure Outline (73 x 117 mm, R=3mm) -->
+    <rect x="-36.5" y="-58.5" width="73.0" height="117.0" rx="3.0" ry="3.0" class="outline"/>
+    <!-- Inner Cavity Outline (68 x 112 mm) -->
+    <rect x="-34.0" y="-56.0" width="68.0" height="112.0" class="cavity"/>
+
+    <!-- Internal PCB Preview Outline (56.5 x 68.0 mm, Y_cad from -22 to +46 => SVG Y from -46 to +22) -->
+    <polygon points="-28.25,-46.0 28.25,-46.0 28.25,15.0 21.25,22.0 -21.25,22.0 -28.25,15.0" class="pcb"/>
+    <text x="0" y="-1.0" class="dim" style="fill:#0d6efd;">内部基板配置 (56.5 × 68.0 mm)</text>
+
+    <!-- Centerlines -->
+    <line x1="-40" y1="0" x2="40" y2="0" class="centerline"/>
+    <line x1="0" y1="-61" x2="0" y2="61" class="centerline"/>
+
+    <!-- LEVEL Pot (R15): X = -18.0, Y_cad = +34.0 => SVG Y = -34.0, D = 7.2 mm -->
+    <circle cx="-18.0" cy="-34.0" r="3.6" class="hole"/>
+    <line x1="-23" y1="-34.0" x2="-13" y2="-34.0" class="cross"/>
+    <line x1="-18.0" y1="-39" x2="-18.0" y2="-29" class="cross"/>
+    <text x="-18.0" y="-40.5" class="label">LEVEL (R15)</text>
+    <text x="-18.0" y="-26.2" class="dim">φ7.2mm (-18, +34)</text>
+
+    <!-- RANGE Pot (R16): X = +18.0, Y_cad = +34.0 => SVG Y = -34.0, D = 7.2 mm -->
+    <circle cx="18.0" cy="-34.0" r="3.6" class="hole"/>
+    <line x1="13" y1="-34.0" x2="23" y2="-34.0" class="cross"/>
+    <line x1="18.0" y1="-39" x2="18.0" y2="-29" class="cross"/>
+    <text x="18.0" y="-40.5" class="label">RANGE (R16)</text>
+    <text x="18.0" y="-26.2" class="dim">φ7.2mm (+18, +34)</text>
+
+    <!-- LED Indicator (D3): X = 0.0, Y_cad = +26.0 => SVG Y = -26.0, D = 6.5 mm -->
+    <circle cx="0.0" cy="-26.0" r="3.25" class="hole"/>
+    <line x1="-5" y1="-26.0" x2="5" y2="-26.0" class="cross"/>
+    <line x1="0.0" y1="-31" x2="0.0" y2="-21" class="cross"/>
+    <text x="0.0" y="-32.0" class="label">LED (D3)</text>
+    <text x="0.0" y="-19.5" class="dim">φ6.5mm (0, +26)</text>
+
+    <!-- VOICE Toggle Switch (SW4/5): X = -14.0, Y_cad = +12.0 => SVG Y = -12.0, D = 6.2 mm -->
+    <circle cx="-14.0" cy="-12.0" r="3.1" class="hole"/>
+    <line x1="-19" y1="-12.0" x2="-9" y2="-12.0" class="cross"/>
+    <line x1="-14.0" y1="-17" x2="-14.0" y2="-7" class="cross"/>
+    <text x="-14.0" y="-17.5" class="label">VOICE (Up/Down)</text>
+    <text x="-14.0" y="-5.0" class="dim">φ6.2mm (-14, +12)</text>
+
+    <!-- BASS Toggle Switch (SW6/7): X = +14.0, Y_cad = +12.0 => SVG Y = -12.0, D = 6.2 mm -->
+    <circle cx="14.0" cy="-12.0" r="3.1" class="hole"/>
+    <line x1="9" y1="-12.0" x2="19" y2="-12.0" class="cross"/>
+    <line x1="14.0" y1="-17" x2="14.0" y2="-7" class="cross"/>
+    <text x="14.0" y="-17.5" class="label">BASS (+47nF)</text>
+    <text x="14.0" y="-5.0" class="dim">φ6.2mm (+14, +12)</text>
+
+    <!-- 3PDT Footswitch (Sw1): X = 0.0, Y_cad = -32.0 => SVG Y = +32.0, D = 12.2 mm -->
+    <circle cx="0.0" cy="32.0" r="6.1" class="hole"/>
+    <line x1="-8" y1="32.0" x2="8" y2="32.0" class="cross"/>
+    <line x1="0.0" y1="24" x2="0.0" y2="40" class="cross"/>
+    <text x="0.0" y="42.5" class="label">3PDT BYPASS (Sw1)</text>
+    <text x="0.0" y="46.0" class="dim">φ12.2mm (0, -32)</text>
+    <text x="0.0" y="53.5" class="dim">▼ 下部 9V電池スペース (26.5 × 48.5 mm)</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 2. NORTH WALL VIEW (DC Jack J3 — 73.0 mm × 38.0 mm)                   -->
+  <!-- ===================================================================== -->
+  <g transform="translate(105, 52)">
+    <text x="0" y="-22" class="label">【奥側面 (North Wall: DC Power Jack J3) — 73.0 × 38.0 mm】</text>
+    <rect x="-36.5" y="-19.0" width="73.0" height="38.0" class="outline"/>
+    <line x1="-40" y1="0" x2="40" y2="0" class="centerline"/>
+    <line x1="0" y1="-21" x2="0" y2="21" class="centerline"/>
+    <circle cx="0.0" cy="1.0" r="6.0" class="hole"/>
+    <line x1="-8" y1="1.0" x2="8" y2="1.0" class="cross"/>
+    <line x1="0" y1="-7" x2="0" y2="9" class="cross"/>
+    <text x="0.0" y="11.5" class="label">DC 9V (J3): φ12.0mm (X=0, 底面から Z=18.0mm)</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 3. LEFT & RIGHT SIDE WALL JACK POSITION (J1 Input / J2 Output)        -->
+  <!-- ===================================================================== -->
+  <g transform="translate(105, 245)">
+    <text x="0" y="-22" class="label">【左右側面 (Side Walls: J1 Input 右側面 / J2 Output 左側面) — 117.0 × 38.0 mm】</text>
+    <rect x="-58.5" y="-19.0" width="117.0" height="38.0" class="outline"/>
+    <line x1="-61" y1="0" x2="61" y2="0" class="centerline"/>
+    <line x1="0" y1="-21" x2="0" y2="21" class="centerline"/>
+    <!-- Y_cad = +4.0 mm (4.0 mm toward North from center) -->
+    <circle cx="-4.0" cy="1.0" r="4.9" class="hole"/>
+    <line x1="-11" y1="1.0" x2="3" y2="1.0" class="cross"/>
+    <line x1="-4.0" y1="-6" x2="-4.0" y2="8" class="cross"/>
+    <text x="-4.0" y="11.5" class="label">INPUT (J1) / OUTPUT (J2): φ9.8mm (中央より上へ +4.0mm, 底面から Z=18.0mm)</text>
+  </g>
+</svg>
+

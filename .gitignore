@@ -1,0 +1,16 @@
+# Local history & tool state / cache
+.history/
+.antigravity/
+.kicad-mcp/
+
+# Environment / secret files
+.env
+.env.*
+
+# KiCad backups & temporary lock/cache files
+*.bak
+*-backups/
+*.lck
+~*.lck
+fp-info-cache
+

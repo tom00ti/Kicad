@@ -1,0 +1,35 @@
+{
+  "title": "DOD Envelope Filter 440 Case (Fusion 360)",
+  "document": "\u7121\u984c",
+  "views": [
+    {
+      "view": "iso",
+      "path": "d:\\Kicad\\hello_kicad\\case\\views\\iso.png"
+    },
+    {
+      "view": "top",
+      "path": "d:\\Kicad\\hello_kicad\\case\\views\\top.png"
+    },
+    {
+      "view": "bottom",
+      "path": "d:\\Kicad\\hello_kicad\\case\\views\\bottom.png"
+    },
+    {
+      "view": "right",
+      "path": "d:\\Kicad\\hello_kicad\\case\\views\\right.png"
+    },
+    {
+      "view": "back",
+      "path": "d:\\Kicad\\hello_kicad\\case\\views\\back.png"
+    },
+    {
+      "view": "front",
+      "path": "d:\\Kicad\\hello_kicad\\case\\views\\front.png"
+    }
+  ],
+  "html_path": "d:\\Kicad\\hello_kicad\\case\\views\\view_sheet.html",
+  "image_size": [
+    1200,
+    900
+  ]
+}

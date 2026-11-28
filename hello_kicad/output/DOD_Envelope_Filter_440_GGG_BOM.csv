@@ -1,0 +1,41 @@
+Category,Reference,Value,Marking_or_ColorCode_4Band,ColorCode_5Band,Type_or_Description,Qty,Mounting
+Resistor,R1,10k,brown-black-orange,brown-black-black-red,1/4W Axial Resistor,1,PCB
+Resistor,R2,100k,brown-black-yellow,brown-black-black-orange,1/4W Axial Resistor,1,PCB
+Resistor,R3,100k,brown-black-yellow,brown-black-black-orange,1/4W Axial Resistor,1,PCB
+Resistor,R4,10k,brown-black-orange,brown-black-black-red,1/4W Axial Resistor,1,PCB
+Resistor,R5,2M2,red-red-green,red-red-black-yellow,1/4W Axial Resistor (GGG 2.2M Range response),1,PCB
+Resistor,R6,2k2,red-red-red,red-red-black-brown,1/4W Axial Resistor,1,PCB
+Resistor,R7,22k,red-red-orange,red-red-black-red,1/4W Axial Resistor,1,PCB
+Resistor,R8,22k,red-red-orange,red-red-black-red,1/4W Axial Resistor,1,PCB
+Resistor,R9,220k,red-red-yellow,red-red-black-orange,1/4W Axial Resistor,1,PCB
+Resistor,R10,220k,red-red-yellow,red-red-black-orange,1/4W Axial Resistor,1,PCB
+Resistor,R11,220k,red-red-yellow,red-red-black-orange,1/4W Axial Resistor,1,PCB
+Resistor,R12,430k,yellow-orange-yellow,yellow-orange-black-orange,1/4W Axial Resistor,1,PCB
+Resistor,R13,100k,brown-black-yellow,brown-black-black-orange,1/4W Axial Resistor,1,PCB
+Resistor,R14,22k,red-red-orange,red-red-black-red,1/4W Axial Resistor,1,PCB
+Resistor,R17,1k,brown-black-red,brown-black-black-brown,1/4W Axial Resistor,1,PCB
+Resistor,R18,1M5,brown-green-green,brown-green-black-yellow,1/4W Axial Resistor,1,PCB
+Capacitor,C1,0.01uF,103,,Film Capacitor (P5.00mm),1,PCB
+Capacitor,C2,0.1uF,104,,Film Capacitor (P5.00mm),1,PCB
+Capacitor,C3,4.7uF,4.7uF (4u7),,Aluminum Electrolytic Capacitor (D5.0mm P2.00mm),1,PCB
+Capacitor,C4,1uF,1uF (105 / 1u),,Unpolarized Film Capacitor (P5.00mm - supports Voice Up/Down polarity),1,PCB
+Capacitor,C5,10uF,10uF (10u),,Aluminum Electrolytic Capacitor (D5.0mm P2.00mm),1,PCB
+Capacitor,C6,0.022uF,223 (203),,Film Capacitor (P5.00mm),1,PCB
+Capacitor,C7,0.022uF,223 (203),,Film Capacitor (P5.00mm),1,PCB
+Capacitor,C8,0.047uF,473,,Film Capacitor (P5.00mm),1,PCB
+Capacitor (MOD),C9,0.047uF,473,,Film Capacitor (P5.00mm - Bass Range MOD parallel with C6),1,PCB
+Capacitor (MOD),C10,0.047uF,473,,Film Capacitor (P5.00mm - Bass Range MOD parallel with C7),1,PCB
+Potentiometer,R15 (GGG R7),100k log,100kA,,Log Taper Potentiometer - Level Control (Pads L1/L2/L3),1,Off-board
+Potentiometer,R16 (GGG R8),100k log,100kA,,Log Taper Potentiometer - Range Control (Pads R2/G),1,Off-board
+IC,IC1,TL022,TL022,,Dual Op-Amp DIP-8 (or TL072 / LM1458) + 8-pin Socket,1,PCB
+Diode,D1,1N914 / 1N4148,1N4148,,Switching Diode DO-35,1,PCB
+Diode,D2,1N914 / 1N4148,1N4148,,Switching Diode DO-35,1,PCB
+Optocoupler,OC1 (VR1),VTL5C4/2,VTL5C4/2,,Vactrols Dual LED/LDR Optocoupler (5-pin),1,PCB
+LED,D3,LED,Red 5mm,,Bypass Indicator LED (Pad L to Sw1c),1,Off-board
+Jack,J1,Input Jack,1/4 TRS Stereo,,Stereo 1/4-inch Phone Jack,1,Off-board
+Jack,J2,Output Jack,1/4 TS Mono,,Mono 1/4-inch Phone Jack,1,Off-board
+Jack,J3,DC Power Jack,2.1mm DC Jack,,DC Power Jack (Center Negative),1,Off-board
+Battery,B1,9v Battery + Snap,9V,,9V Battery & Snap Connector,1,Off-board
+Switch,Sw1 (SW1-SW3),3PDT Foot Switch,3PDT,,Heavy Duty 3PDT Foot Switch (True Bypass),1,Off-board
+Switch (MOD),SW_VOICE (SW4/SW5),DPDT Mini Toggle ON-ON,DPDT,,Voice (Up / Down) Polarity Reversal Switch (Pads VA/VK/VC/VG),1,Off-board
+Switch (MOD),SW_BASS (SW6/SW7),DPDT Mini Toggle ON-ON,DPDT,,Bass Range (+47nF Parallel) Switch (Pads B2/B1/B3/B4),1,Off-board
